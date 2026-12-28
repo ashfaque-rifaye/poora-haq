@@ -1,0 +1,20 @@
+{
+ "patram15-bf16": {
+  "receipts": 99,
+  "total": [
+   89,
+   94
+  ],
+  "subtotal": [
+   64,
+   64
+  ],
+  "line_prices": {
+   "matched": 233,
+   "read": 260,
+   "truth": 242,
+   "f1": 0.9283
+  },
+  "unusable_answers": 0
+ }
+}

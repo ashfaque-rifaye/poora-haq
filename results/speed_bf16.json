@@ -1,0 +1,14 @@
+{
+ "quant": "bf16",
+ "gpu": "AMD Instinct MI300X VF",
+ "families": 6,
+ "pages": 33,
+ "model_calls": 99,
+ "pages_per_minute": 10.77,
+ "seconds_per_family_median": 31.1,
+ "seconds_per_family_max": 32.0,
+ "seconds_per_call_median": 0.33,
+ "tokens_per_second": 51.7,
+ "peak_memory_gb": 17.7,
+ "usd_per_1000_pages_at_2_59_an_hour": 4.01
+}

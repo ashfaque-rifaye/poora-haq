@@ -1,0 +1,2392 @@
+{
+ "T01": {
+  "why": "Road accident; family asks for one scheme, three apply",
+  "asked": [
+   "PMJJBY"
+  ],
+  "expect": [
+   "PAY",
+   "PAY",
+   "PAY"
+  ],
+  "amounts": [
+   2,
+   2,
+   2
+  ],
+  "docs": [
+   "claim",
+   "death",
+   "front",
+   "passbook",
+   "fir",
+   "pm"
+  ],
+  "look": "photo",
+  "truth": {
+   "claim": {
+    "deceased": "Suresh Babu Naik",
+    "date_of_death": "2026-09-14",
+    "claimant": "Kamala Bai",
+    "claim_date": "2026-10-05",
+    "schemes_ticked": [
+     "PMJJBY"
+    ]
+   },
+   "death": {
+    "deceased": "Suresh Babu Naik",
+    "date_of_death": "2026-09-14"
+   },
+   "front": {
+    "holder": "Suresh Babu Naik",
+    "date_of_birth": "1984-07-15",
+    "opened_on": "2019-03-12",
+    "pmjdy": true,
+    "nominee": "Kamala Bai"
+   },
+   "passbook": {
+    "rows": [
+     [
+      "2025-05-01",
+      "BALANCE B/F",
+      "",
+      ""
+     ],
+     [
+      "2025-05-18",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2025-05-28",
+      "TO PMJJBY RENEWAL 2025-26",
+      "436.00",
+      ""
+     ],
+     [
+      "2025-05-28",
+      "TO PMSBY RENEWAL 2025-26",
+      "20.00",
+      ""
+     ],
+     [
+      "2025-06-30",
+      "CREDIT INTEREST",
+      "",
+      "20.00"
+     ],
+     [
+      "2025-07-13",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2025-08-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-09-20",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2025-09-30",
+      "CREDIT INTEREST",
+      "",
+      "55.00"
+     ],
+     [
+      "2025-11-15",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2025-12-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-12-30",
+      "CREDIT INTEREST",
+      "",
+      "26.00"
+     ],
+     [
+      "2026-01-18",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2026-03-16",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-03-30",
+      "CREDIT INTEREST",
+      "",
+      "45.00"
+     ],
+     [
+      "2026-04-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2026-05-16",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-05-27",
+      "TO PMJJBY RENEWAL 2026-27",
+      "436.00",
+      ""
+     ],
+     [
+      "2026-05-27",
+      "TO PMSBY RENEWAL 2026-27",
+      "20.00",
+      ""
+     ],
+     [
+      "2026-06-30",
+      "CREDIT INTEREST",
+      "",
+      "57.00"
+     ],
+     [
+      "2026-07-22",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-08-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2026-08-20",
+      "ATM CASH WDL RUPAY CARD PATHALGAON",
+      "700.00",
+      ""
+     ],
+     [
+      "2026-09-16",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2026-09-30",
+      "CREDIT INTEREST",
+      "",
+      "24.00"
+     ]
+    ]
+   },
+   "fir": {
+    "victim": "Suresh Babu Naik",
+    "occurrence_date": "2026-09-14"
+   },
+   "pm": {
+    "deceased": "Suresh Babu Naik",
+    "date_of_death": "2026-09-14"
+   }
+  }
+ },
+ "T02": {
+  "why": "Account opened before 28 Aug 2018, so RuPay pays 1 lakh",
+  "asked": [
+   "PMJJBY"
+  ],
+  "expect": [
+   "PAY",
+   "PAY",
+   "PAY"
+  ],
+  "amounts": [
+   2,
+   2,
+   1
+  ],
+  "docs": [
+   "claim",
+   "death",
+   "front",
+   "passbook",
+   "fir",
+   "pm"
+  ],
+  "look": "scan",
+  "truth": {
+   "claim": {
+    "deceased": "Mahesh Chandra Meena",
+    "date_of_death": "2026-09-14",
+    "claimant": "Lakshmi Ammal",
+    "claim_date": "2026-10-05",
+    "schemes_ticked": [
+     "PMJJBY"
+    ]
+   },
+   "death": {
+    "deceased": "Mahesh Chandra Meena",
+    "date_of_death": "2026-09-14"
+   },
+   "front": {
+    "holder": "Mahesh Chandra Meena",
+    "date_of_birth": "1984-07-15",
+    "opened_on": "2016-01-21",
+    "pmjdy": true,
+    "nominee": "Lakshmi Ammal"
+   },
+   "passbook": {
+    "rows": [
+     [
+      "2025-05-01",
+      "BALANCE B/F",
+      "",
+      ""
+     ],
+     [
+      "2025-05-14",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2025-05-28",
+      "AUTO DR PMJJBY INS PREM",
+      "436.00",
+      ""
+     ],
+     [
+      "2025-05-28",
+      "AUTO DR PMSBY INS PREM",
+      "20.00",
+      ""
+     ],
+     [
+      "2025-06-30",
+      "CREDIT INTEREST",
+      "",
+      "36.00"
+     ],
+     [
+      "2025-07-17",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2025-08-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-09-24",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2025-09-30",
+      "CREDIT INTEREST",
+      "",
+      "26.00"
+     ],
+     [
+      "2025-11-20",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2025-12-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-12-30",
+      "CREDIT INTEREST",
+      "",
+      "51.00"
+     ],
+     [
+      "2026-01-12",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-03-12",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-03-30",
+      "CREDIT INTEREST",
+      "",
+      "11.00"
+     ],
+     [
+      "2026-04-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2026-05-12",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2026-05-27",
+      "AUTO DR PMJJBY INS PREM",
+      "436.00",
+      ""
+     ],
+     [
+      "2026-05-27",
+      "AUTO DR PMSBY INS PREM",
+      "20.00",
+      ""
+     ],
+     [
+      "2026-06-30",
+      "CREDIT INTEREST",
+      "",
+      "52.00"
+     ],
+     [
+      "2026-07-11",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-08-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2026-08-20",
+      "ATM CASH WDL RUPAY CARD MANAPPARAI",
+      "200.00",
+      ""
+     ],
+     [
+      "2026-09-13",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-09-30",
+      "CREDIT INTEREST",
+      "",
+      "28.00"
+     ]
+    ]
+   },
+   "fir": {
+    "victim": "Mahesh Chandra Meena",
+    "occurrence_date": "2026-09-14"
+   },
+   "pm": {
+    "deceased": "Mahesh Chandra Meena",
+    "date_of_death": "2026-09-14"
+   }
+  }
+ },
+ "T03": {
+  "why": "Death from illness; only life cover applies",
+  "asked": [
+   "PMJJBY"
+  ],
+  "expect": [
+   "PAY",
+   "NO",
+   "NO"
+  ],
+  "amounts": [
+   2,
+   0,
+   0
+  ],
+  "docs": [
+   "claim",
+   "death",
+   "front",
+   "passbook"
+  ],
+  "look": "scan",
+  "truth": {
+   "claim": {
+    "deceased": "Dinesh Kumar Sahu",
+    "date_of_death": "2026-09-14",
+    "claimant": "Savitri Devi",
+    "claim_date": "2026-10-05",
+    "schemes_ticked": [
+     "PMJJBY"
+    ]
+   },
+   "death": {
+    "deceased": "Dinesh Kumar Sahu",
+    "date_of_death": "2026-09-14"
+   },
+   "front": {
+    "holder": "Dinesh Kumar Sahu",
+    "date_of_birth": "1984-07-15",
+    "opened_on": "2019-03-12",
+    "pmjdy": true,
+    "nominee": "Savitri Devi"
+   },
+   "passbook": {
+    "rows": [
+     [
+      "2025-05-01",
+      "BALANCE B/F",
+      "",
+      ""
+     ],
+     [
+      "2025-05-16",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2025-05-28",
+      "PMJJBY PREMIUM AUTO DEBIT",
+      "436.00",
+      ""
+     ],
+     [
+      "2025-05-28",
+      "PMSBY PREMIUM AUTO DEBIT",
+      "20.00",
+      ""
+     ],
+     [
+      "2025-06-30",
+      "CREDIT INTEREST",
+      "",
+      "39.00"
+     ],
+     [
+      "2025-07-14",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2025-08-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-09-18",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2025-09-30",
+      "CREDIT INTEREST",
+      "",
+      "52.00"
+     ],
+     [
+      "2025-11-22",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2025-12-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-12-30",
+      "CREDIT INTEREST",
+      "",
+      "21.00"
+     ],
+     [
+      "2026-01-16",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2026-03-22",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2026-03-30",
+      "CREDIT INTEREST",
+      "",
+      "50.00"
+     ],
+     [
+      "2026-04-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2026-05-22",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-05-27",
+      "PMJJBY PREMIUM AUTO DEBIT",
+      "436.00",
+      ""
+     ],
+     [
+      "2026-05-27",
+      "PMSBY PREMIUM AUTO DEBIT",
+      "20.00",
+      ""
+     ],
+     [
+      "2026-06-30",
+      "CREDIT INTEREST",
+      "",
+      "9.00"
+     ],
+     [
+      "2026-07-22",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2026-08-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2026-08-20",
+      "ATM CASH WDL RUPAY CARD BAGODAR",
+      "700.00",
+      ""
+     ],
+     [
+      "2026-09-16",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-09-30",
+      "CREDIT INTEREST",
+      "",
+      "57.00"
+     ]
+    ]
+   }
+  }
+ },
+ "T04": {
+  "why": "Last card use was 120 days before the accident",
+  "asked": [
+   "PMJJBY"
+  ],
+  "expect": [
+   "PAY",
+   "PAY",
+   "NO"
+  ],
+  "amounts": [
+   2,
+   2,
+   0
+  ],
+  "docs": [
+   "claim",
+   "death",
+   "front",
+   "passbook",
+   "fir",
+   "pm"
+  ],
+  "look": "scan",
+  "truth": {
+   "claim": {
+    "deceased": "Ganesh Prasad Verma",
+    "date_of_death": "2026-09-14",
+    "claimant": "Meena Kumari",
+    "claim_date": "2026-10-05",
+    "schemes_ticked": [
+     "PMJJBY"
+    ]
+   },
+   "death": {
+    "deceased": "Ganesh Prasad Verma",
+    "date_of_death": "2026-09-14"
+   },
+   "front": {
+    "holder": "Ganesh Prasad Verma",
+    "date_of_birth": "1984-07-15",
+    "opened_on": "2019-03-12",
+    "pmjdy": true,
+    "nominee": "Meena Kumari"
+   },
+   "passbook": {
+    "rows": [
+     [
+      "2025-05-01",
+      "BALANCE B/F",
+      "",
+      ""
+     ],
+     [
+      "2025-05-23",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2025-05-28",
+      "TO PMJJBY RENEWAL 2025-26",
+      "436.00",
+      ""
+     ],
+     [
+      "2025-05-28",
+      "TO PMSBY RENEWAL 2025-26",
+      "20.00",
+      ""
+     ],
+     [
+      "2025-06-30",
+      "CREDIT INTEREST",
+      "",
+      "16.00"
+     ],
+     [
+      "2025-07-21",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2025-08-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-09-12",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2025-09-30",
+      "CREDIT INTEREST",
+      "",
+      "18.00"
+     ],
+     [
+      "2025-11-22",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2025-12-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-12-30",
+      "CREDIT INTEREST",
+      "",
+      "45.00"
+     ],
+     [
+      "2026-01-13",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2026-03-21",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2026-03-30",
+      "CREDIT INTEREST",
+      "",
+      "39.00"
+     ],
+     [
+      "2026-04-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2026-05-17",
+      "ATM CASH WDL RUPAY CARD SHIRUR",
+      "700.00",
+      ""
+     ],
+     [
+      "2026-05-22",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-05-27",
+      "TO PMJJBY RENEWAL 2026-27",
+      "436.00",
+      ""
+     ],
+     [
+      "2026-05-27",
+      "TO PMSBY RENEWAL 2026-27",
+      "20.00",
+      ""
+     ],
+     [
+      "2026-06-30",
+      "CREDIT INTEREST",
+      "",
+      "17.00"
+     ],
+     [
+      "2026-07-11",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-08-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2026-09-22",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-09-30",
+      "CREDIT INTEREST",
+      "",
+      "13.00"
+     ]
+    ]
+   },
+   "fir": {
+    "victim": "Ganesh Prasad Verma",
+    "occurrence_date": "2026-09-14"
+   },
+   "pm": {
+    "deceased": "Ganesh Prasad Verma",
+    "date_of_death": "2026-09-14"
+   }
+  }
+ },
+ "T05": {
+  "why": "Card used exactly 90 days before the accident",
+  "asked": [
+   "PMJJBY"
+  ],
+  "expect": [
+   "PAY",
+   "PAY",
+   "PAY"
+  ],
+  "amounts": [
+   2,
+   2,
+   2
+  ],
+  "docs": [
+   "claim",
+   "death",
+   "front",
+   "passbook",
+   "fir",
+   "pm"
+  ],
+  "look": "scan",
+  "truth": {
+   "claim": {
+    "deceased": "Rajesh Kumar Gond",
+    "date_of_death": "2026-09-14",
+    "claimant": "Radha Bai",
+    "claim_date": "2026-10-05",
+    "schemes_ticked": [
+     "PMJJBY"
+    ]
+   },
+   "death": {
+    "deceased": "Rajesh Kumar Gond",
+    "date_of_death": "2026-09-14"
+   },
+   "front": {
+    "holder": "Rajesh Kumar Gond",
+    "date_of_birth": "1984-07-15",
+    "opened_on": "2019-03-12",
+    "pmjdy": true,
+    "nominee": "Radha Bai"
+   },
+   "passbook": {
+    "rows": [
+     [
+      "2025-05-01",
+      "BALANCE B/F",
+      "",
+      ""
+     ],
+     [
+      "2025-05-16",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2025-05-28",
+      "AUTO DR PMJJBY INS PREM",
+      "436.00",
+      ""
+     ],
+     [
+      "2025-05-28",
+      "AUTO DR PMSBY INS PREM",
+      "20.00",
+      ""
+     ],
+     [
+      "2025-06-30",
+      "CREDIT INTEREST",
+      "",
+      "46.00"
+     ],
+     [
+      "2025-07-15",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2025-08-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-09-17",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2025-09-30",
+      "CREDIT INTEREST",
+      "",
+      "42.00"
+     ],
+     [
+      "2025-11-24",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2025-12-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-12-30",
+      "CREDIT INTEREST",
+      "",
+      "56.00"
+     ],
+     [
+      "2026-01-16",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-03-14",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2026-03-30",
+      "CREDIT INTEREST",
+      "",
+      "9.00"
+     ],
+     [
+      "2026-04-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2026-05-15",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2026-05-27",
+      "AUTO DR PMJJBY INS PREM",
+      "436.00",
+      ""
+     ],
+     [
+      "2026-05-27",
+      "AUTO DR PMSBY INS PREM",
+      "20.00",
+      ""
+     ],
+     [
+      "2026-06-16",
+      "POS PURCHASE RUPAY CARD KIRANA GOGUNDA",
+      "200.00",
+      ""
+     ],
+     [
+      "2026-06-30",
+      "CREDIT INTEREST",
+      "",
+      "23.00"
+     ],
+     [
+      "2026-07-10",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-08-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2026-09-24",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2026-09-30",
+      "CREDIT INTEREST",
+      "",
+      "35.00"
+     ]
+    ]
+   },
+   "fir": {
+    "victim": "Rajesh Kumar Gond",
+    "occurrence_date": "2026-09-14"
+   },
+   "pm": {
+    "deceased": "Rajesh Kumar Gond",
+    "date_of_death": "2026-09-14"
+   }
+  }
+ },
+ "T06": {
+  "why": "Card used 91 days before the accident",
+  "asked": [
+   "PMJJBY"
+  ],
+  "expect": [
+   "PAY",
+   "PAY",
+   "NO"
+  ],
+  "amounts": [
+   2,
+   2,
+   0
+  ],
+  "docs": [
+   "claim",
+   "death",
+   "front",
+   "passbook",
+   "fir",
+   "pm"
+  ],
+  "look": "scan",
+  "truth": {
+   "claim": {
+    "deceased": "Murugan Selvam Pillai",
+    "date_of_death": "2026-09-14",
+    "claimant": "Anita Devi",
+    "claim_date": "2026-10-05",
+    "schemes_ticked": [
+     "PMJJBY"
+    ]
+   },
+   "death": {
+    "deceased": "Murugan Selvam Pillai",
+    "date_of_death": "2026-09-14"
+   },
+   "front": {
+    "holder": "Murugan Selvam Pillai",
+    "date_of_birth": "1984-07-15",
+    "opened_on": "2019-03-12",
+    "pmjdy": true,
+    "nominee": "Anita Devi"
+   },
+   "passbook": {
+    "rows": [
+     [
+      "2025-05-01",
+      "BALANCE B/F",
+      "",
+      ""
+     ],
+     [
+      "2025-05-22",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2025-05-28",
+      "PMJJBY PREMIUM AUTO DEBIT",
+      "436.00",
+      ""
+     ],
+     [
+      "2025-05-28",
+      "PMSBY PREMIUM AUTO DEBIT",
+      "20.00",
+      ""
+     ],
+     [
+      "2025-06-30",
+      "CREDIT INTEREST",
+      "",
+      "53.00"
+     ],
+     [
+      "2025-07-17",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2025-08-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-09-11",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2025-09-30",
+      "CREDIT INTEREST",
+      "",
+      "48.00"
+     ],
+     [
+      "2025-11-16",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2025-12-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-12-30",
+      "CREDIT INTEREST",
+      "",
+      "32.00"
+     ],
+     [
+      "2026-01-16",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-03-21",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2026-03-30",
+      "CREDIT INTEREST",
+      "",
+      "12.00"
+     ],
+     [
+      "2026-04-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2026-05-20",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2026-05-27",
+      "PMJJBY PREMIUM AUTO DEBIT",
+      "436.00",
+      ""
+     ],
+     [
+      "2026-05-27",
+      "PMSBY PREMIUM AUTO DEBIT",
+      "20.00",
+      ""
+     ],
+     [
+      "2026-06-15",
+      "POS PURCHASE RUPAY CARD KIRANA PATHALGAON",
+      "500.00",
+      ""
+     ],
+     [
+      "2026-06-30",
+      "CREDIT INTEREST",
+      "",
+      "27.00"
+     ],
+     [
+      "2026-07-10",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2026-08-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2026-09-22",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-09-30",
+      "CREDIT INTEREST",
+      "",
+      "44.00"
+     ]
+    ]
+   },
+   "fir": {
+    "victim": "Murugan Selvam Pillai",
+    "occurrence_date": "2026-09-14"
+   },
+   "pm": {
+    "deceased": "Murugan Selvam Pillai",
+    "date_of_death": "2026-09-14"
+   }
+  }
+ },
+ "T07": {
+  "why": "Only the Rs 20 accident premium was ever paid",
+  "asked": [
+   "PMSBY"
+  ],
+  "expect": [
+   "NO",
+   "PAY",
+   "PAY"
+  ],
+  "amounts": [
+   0,
+   2,
+   2
+  ],
+  "docs": [
+   "claim",
+   "death",
+   "front",
+   "passbook",
+   "fir",
+   "pm"
+  ],
+  "look": "scan",
+  "truth": {
+   "claim": {
+    "deceased": "Prakash Rao Jadhav",
+    "date_of_death": "2026-09-14",
+    "claimant": "Parvati Bai",
+    "claim_date": "2026-10-05",
+    "schemes_ticked": [
+     "PMSBY"
+    ]
+   },
+   "death": {
+    "deceased": "Prakash Rao Jadhav",
+    "date_of_death": "2026-09-14"
+   },
+   "front": {
+    "holder": "Prakash Rao Jadhav",
+    "date_of_birth": "1984-07-15",
+    "opened_on": "2019-03-12",
+    "pmjdy": true,
+    "nominee": "Parvati Bai"
+   },
+   "passbook": {
+    "rows": [
+     [
+      "2025-05-01",
+      "BALANCE B/F",
+      "",
+      ""
+     ],
+     [
+      "2025-05-14",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2025-05-28",
+      "TO PMSBY RENEWAL 2025-26",
+      "20.00",
+      ""
+     ],
+     [
+      "2025-06-30",
+      "CREDIT INTEREST",
+      "",
+      "10.00"
+     ],
+     [
+      "2025-07-17",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2025-08-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-09-21",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2025-09-30",
+      "CREDIT INTEREST",
+      "",
+      "37.00"
+     ],
+     [
+      "2025-11-17",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2025-12-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-12-30",
+      "CREDIT INTEREST",
+      "",
+      "13.00"
+     ],
+     [
+      "2026-01-22",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2026-03-24",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-03-30",
+      "CREDIT INTEREST",
+      "",
+      "15.00"
+     ],
+     [
+      "2026-04-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2026-05-11",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-05-27",
+      "TO PMSBY RENEWAL 2026-27",
+      "20.00",
+      ""
+     ],
+     [
+      "2026-06-30",
+      "CREDIT INTEREST",
+      "",
+      "51.00"
+     ],
+     [
+      "2026-07-18",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2026-08-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2026-08-20",
+      "ATM CASH WDL RUPAY CARD MANAPPARAI",
+      "200.00",
+      ""
+     ],
+     [
+      "2026-09-21",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2026-09-30",
+      "CREDIT INTEREST",
+      "",
+      "32.00"
+     ]
+    ]
+   },
+   "fir": {
+    "victim": "Prakash Rao Jadhav",
+    "occurrence_date": "2026-09-14"
+   },
+   "pm": {
+    "deceased": "Prakash Rao Jadhav",
+    "date_of_death": "2026-09-14"
+   }
+  }
+ },
+ "T08": {
+  "why": "Life premium debited, then reversed the same day",
+  "asked": [
+   "PMJJBY"
+  ],
+  "expect": [
+   "NO",
+   "PAY",
+   "PAY"
+  ],
+  "amounts": [
+   0,
+   2,
+   2
+  ],
+  "docs": [
+   "claim",
+   "death",
+   "front",
+   "passbook",
+   "fir",
+   "pm"
+  ],
+  "look": "photocopy",
+  "truth": {
+   "claim": {
+    "deceased": "Lakhan Singh Bhil",
+    "date_of_death": "2026-09-14",
+    "claimant": "Geeta Devi",
+    "claim_date": "2026-10-05",
+    "schemes_ticked": [
+     "PMJJBY"
+    ]
+   },
+   "death": {
+    "deceased": "Lakhan Singh Bhil",
+    "date_of_death": "2026-09-14"
+   },
+   "front": {
+    "holder": "Lakhan Singh Bhil",
+    "date_of_birth": "1984-07-15",
+    "opened_on": "2019-03-12",
+    "pmjdy": true,
+    "nominee": "Geeta Devi"
+   },
+   "passbook": {
+    "rows": [
+     [
+      "2025-05-01",
+      "BALANCE B/F",
+      "",
+      ""
+     ],
+     [
+      "2025-05-11",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2025-05-28",
+      "AUTO DR PMJJBY INS PREM",
+      "436.00",
+      ""
+     ],
+     [
+      "2025-05-28",
+      "AUTO DR PMSBY INS PREM",
+      "20.00",
+      ""
+     ],
+     [
+      "2025-06-30",
+      "CREDIT INTEREST",
+      "",
+      "13.00"
+     ],
+     [
+      "2025-07-12",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2025-08-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-09-15",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2025-09-30",
+      "CREDIT INTEREST",
+      "",
+      "40.00"
+     ],
+     [
+      "2025-11-18",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2025-12-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-12-30",
+      "CREDIT INTEREST",
+      "",
+      "10.00"
+     ],
+     [
+      "2026-01-15",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2026-03-10",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-03-30",
+      "CREDIT INTEREST",
+      "",
+      "22.00"
+     ],
+     [
+      "2026-04-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2026-05-20",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-05-27",
+      "AUTO DR PMJJBY INS PREM",
+      "436.00",
+      ""
+     ],
+     [
+      "2026-05-27",
+      "REVERSAL PMJJBY PREMIUM",
+      "",
+      "436.00"
+     ],
+     [
+      "2026-05-27",
+      "AUTO DR PMSBY INS PREM",
+      "20.00",
+      ""
+     ],
+     [
+      "2026-06-30",
+      "CREDIT INTEREST",
+      "",
+      "25.00"
+     ],
+     [
+      "2026-07-17",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-08-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2026-08-20",
+      "ATM CASH WDL RUPAY CARD BAGODAR",
+      "1,000.00",
+      ""
+     ],
+     [
+      "2026-09-24",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2026-09-30",
+      "CREDIT INTEREST",
+      "",
+      "14.00"
+     ]
+    ]
+   },
+   "fir": {
+    "victim": "Lakhan Singh Bhil",
+    "occurrence_date": "2026-09-14"
+   },
+   "pm": {
+    "deceased": "Lakhan Singh Bhil",
+    "date_of_death": "2026-09-14"
+   }
+  }
+ },
+ "T09": {
+  "why": "Joined 20 days before death from illness",
+  "asked": [
+   "PMJJBY"
+  ],
+  "expect": [
+   "NO",
+   "NO",
+   "NO"
+  ],
+  "amounts": [
+   0,
+   0,
+   0
+  ],
+  "docs": [
+   "claim",
+   "death",
+   "front",
+   "passbook"
+  ],
+  "look": "scan",
+  "truth": {
+   "claim": {
+    "deceased": "Santosh Kumar Mahto",
+    "date_of_death": "2026-10-10",
+    "claimant": "Shanti Devi",
+    "claim_date": "2026-11-02",
+    "schemes_ticked": [
+     "PMJJBY"
+    ]
+   },
+   "death": {
+    "deceased": "Santosh Kumar Mahto",
+    "date_of_death": "2026-10-10"
+   },
+   "front": {
+    "holder": "Santosh Kumar Mahto",
+    "date_of_birth": "1984-07-15",
+    "opened_on": "2019-03-12",
+    "pmjdy": true,
+    "nominee": "Shanti Devi"
+   },
+   "passbook": {
+    "rows": [
+     [
+      "2025-05-01",
+      "BALANCE B/F",
+      "",
+      ""
+     ],
+     [
+      "2025-05-15",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2025-06-30",
+      "CREDIT INTEREST",
+      "",
+      "38.00"
+     ],
+     [
+      "2025-07-14",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2025-08-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-09-17",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2025-09-30",
+      "CREDIT INTEREST",
+      "",
+      "18.00"
+     ],
+     [
+      "2025-11-12",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2025-12-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-12-30",
+      "CREDIT INTEREST",
+      "",
+      "29.00"
+     ],
+     [
+      "2026-01-15",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2026-03-24",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2026-03-30",
+      "CREDIT INTEREST",
+      "",
+      "12.00"
+     ],
+     [
+      "2026-04-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2026-05-22",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2026-06-30",
+      "CREDIT INTEREST",
+      "",
+      "23.00"
+     ],
+     [
+      "2026-07-20",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-08-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2026-08-20",
+      "ATM CASH WDL RUPAY CARD SHIRUR",
+      "200.00",
+      ""
+     ],
+     [
+      "2026-09-20",
+      "PMJJBY PREMIUM AUTO DEBIT",
+      "342.00",
+      ""
+     ],
+     [
+      "2026-09-22",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-09-30",
+      "CREDIT INTEREST",
+      "",
+      "41.00"
+     ]
+    ]
+   }
+  }
+ },
+ "T10": {
+  "why": "Joined 20 days before an accident; waiting period does not apply",
+  "asked": [
+   "PMJJBY"
+  ],
+  "expect": [
+   "PAY",
+   "PAY",
+   "PAY"
+  ],
+  "amounts": [
+   2,
+   2,
+   2
+  ],
+  "docs": [
+   "claim",
+   "death",
+   "front",
+   "passbook",
+   "fir",
+   "pm"
+  ],
+  "look": "scan",
+  "truth": {
+   "claim": {
+    "deceased": "Ramesh Kumar Yadav",
+    "date_of_death": "2026-10-10",
+    "claimant": "Sunita Devi",
+    "claim_date": "2026-11-02",
+    "schemes_ticked": [
+     "PMJJBY"
+    ]
+   },
+   "death": {
+    "deceased": "Ramesh Kumar Yadav",
+    "date_of_death": "2026-10-10"
+   },
+   "front": {
+    "holder": "Ramesh Kumar Yadav",
+    "date_of_birth": "1984-07-15",
+    "opened_on": "2019-03-12",
+    "pmjdy": true,
+    "nominee": "Sunita Devi"
+   },
+   "passbook": {
+    "rows": [
+     [
+      "2025-05-01",
+      "BALANCE B/F",
+      "",
+      ""
+     ],
+     [
+      "2025-05-15",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2025-06-30",
+      "CREDIT INTEREST",
+      "",
+      "32.00"
+     ],
+     [
+      "2025-07-19",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2025-08-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-09-11",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2025-09-30",
+      "CREDIT INTEREST",
+      "",
+      "12.00"
+     ],
+     [
+      "2025-11-21",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2025-12-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-12-30",
+      "CREDIT INTEREST",
+      "",
+      "18.00"
+     ],
+     [
+      "2026-01-20",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-03-18",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2026-03-30",
+      "CREDIT INTEREST",
+      "",
+      "15.00"
+     ],
+     [
+      "2026-04-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2026-05-24",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2026-06-30",
+      "CREDIT INTEREST",
+      "",
+      "41.00"
+     ],
+     [
+      "2026-07-13",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2026-08-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2026-08-20",
+      "ATM CASH WDL RUPAY CARD GOGUNDA",
+      "1,000.00",
+      ""
+     ],
+     [
+      "2026-09-20",
+      "TO PMJJBY RENEWAL 2026-27",
+      "342.00",
+      ""
+     ],
+     [
+      "2026-09-20",
+      "TO PMSBY RENEWAL 2026-27",
+      "20.00",
+      ""
+     ],
+     [
+      "2026-09-24",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2026-09-30",
+      "CREDIT INTEREST",
+      "",
+      "41.00"
+     ]
+    ]
+   },
+   "fir": {
+    "victim": "Ramesh Kumar Yadav",
+    "occurrence_date": "2026-10-10"
+   },
+   "pm": {
+    "deceased": "Ramesh Kumar Yadav",
+    "date_of_death": "2026-10-10"
+   }
+  }
+ },
+ "T11": {
+  "why": "Joined 45 days before death from illness",
+  "asked": [
+   "PMJJBY"
+  ],
+  "expect": [
+   "PAY",
+   "NO",
+   "NO"
+  ],
+  "amounts": [
+   2,
+   0,
+   0
+  ],
+  "docs": [
+   "claim",
+   "death",
+   "front",
+   "passbook"
+  ],
+  "look": "scan",
+  "truth": {
+   "claim": {
+    "deceased": "Suresh Babu Naik",
+    "date_of_death": "2026-11-04",
+    "claimant": "Kamala Bai",
+    "claim_date": "2026-11-24",
+    "schemes_ticked": [
+     "PMJJBY"
+    ]
+   },
+   "death": {
+    "deceased": "Suresh Babu Naik",
+    "date_of_death": "2026-11-04"
+   },
+   "front": {
+    "holder": "Suresh Babu Naik",
+    "date_of_birth": "1984-07-15",
+    "opened_on": "2019-03-12",
+    "pmjdy": true,
+    "nominee": "Kamala Bai"
+   },
+   "passbook": {
+    "rows": [
+     [
+      "2025-05-01",
+      "BALANCE B/F",
+      "",
+      ""
+     ],
+     [
+      "2025-05-18",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2025-06-30",
+      "CREDIT INTEREST",
+      "",
+      "44.00"
+     ],
+     [
+      "2025-07-17",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2025-08-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-09-19",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2025-09-30",
+      "CREDIT INTEREST",
+      "",
+      "18.00"
+     ],
+     [
+      "2025-11-11",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2025-12-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-12-30",
+      "CREDIT INTEREST",
+      "",
+      "36.00"
+     ],
+     [
+      "2026-01-18",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2026-03-14",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2026-03-30",
+      "CREDIT INTEREST",
+      "",
+      "30.00"
+     ],
+     [
+      "2026-04-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2026-05-12",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-06-30",
+      "CREDIT INTEREST",
+      "",
+      "34.00"
+     ],
+     [
+      "2026-07-20",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2026-08-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2026-08-20",
+      "ATM CASH WDL RUPAY CARD PATHALGAON",
+      "500.00",
+      ""
+     ],
+     [
+      "2026-09-20",
+      "AUTO DR PMJJBY INS PREM",
+      "342.00",
+      ""
+     ],
+     [
+      "2026-09-24",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2026-09-30",
+      "CREDIT INTEREST",
+      "",
+      "46.00"
+     ],
+     [
+      "2026-11-14",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ]
+    ]
+   }
+  }
+ },
+ "T12": {
+  "why": "Illness 14 days after a renewal; no new waiting period",
+  "asked": [
+   "PMJJBY"
+  ],
+  "expect": [
+   "PAY",
+   "NO",
+   "NO"
+  ],
+  "amounts": [
+   2,
+   0,
+   0
+  ],
+  "docs": [
+   "claim",
+   "death",
+   "front",
+   "passbook"
+  ],
+  "look": "photo",
+  "truth": {
+   "claim": {
+    "deceased": "Mahesh Chandra Meena",
+    "date_of_death": "2026-06-10",
+    "claimant": "Lakshmi Ammal",
+    "claim_date": "2026-07-01",
+    "schemes_ticked": [
+     "PMJJBY"
+    ]
+   },
+   "death": {
+    "deceased": "Mahesh Chandra Meena",
+    "date_of_death": "2026-06-10"
+   },
+   "front": {
+    "holder": "Mahesh Chandra Meena",
+    "date_of_birth": "1984-07-15",
+    "opened_on": "2019-03-12",
+    "pmjdy": true,
+    "nominee": "Lakshmi Ammal"
+   },
+   "passbook": {
+    "rows": [
+     [
+      "2025-05-01",
+      "BALANCE B/F",
+      "",
+      ""
+     ],
+     [
+      "2025-05-21",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2025-05-28",
+      "PMJJBY PREMIUM AUTO DEBIT",
+      "436.00",
+      ""
+     ],
+     [
+      "2025-05-28",
+      "PMSBY PREMIUM AUTO DEBIT",
+      "20.00",
+      ""
+     ],
+     [
+      "2025-06-30",
+      "CREDIT INTEREST",
+      "",
+      "14.00"
+     ],
+     [
+      "2025-07-22",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2025-08-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-09-13",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,142.00"
+     ],
+     [
+      "2025-09-30",
+      "CREDIT INTEREST",
+      "",
+      "39.00"
+     ],
+     [
+      "2025-11-17",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2025-12-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2025-12-30",
+      "CREDIT INTEREST",
+      "",
+      "20.00"
+     ],
+     [
+      "2026-01-15",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2026-03-10",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "2,448.00"
+     ],
+     [
+      "2026-03-30",
+      "CREDIT INTEREST",
+      "",
+      "27.00"
+     ],
+     [
+      "2026-04-09",
+      "PM KISAN DBT CREDIT",
+      "",
+      "2,000.00"
+     ],
+     [
+      "2026-05-14",
+      "MGNREGA WAGE CREDIT",
+      "",
+      "1,530.00"
+     ],
+     [
+      "2026-05-27",
+      "PMJJBY PREMIUM AUTO DEBIT",
+      "436.00",
+      ""
+     ],
+     [
+      "2026-05-27",
+      "PMSBY PREMIUM AUTO DEBIT",
+      "20.00",
+      ""
+     ],
+     [
+      "2026-06-30",
+      "CREDIT INTEREST",
+      "",
+      "26.00"
+     ]
+    ]
+   }
+  }
+ }
+}

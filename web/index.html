@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Poora Haq: every payout a family is owed</title>
+<meta name="description" content="Poora Haq reads a bereaved family's papers with Patram 1.5 and finds every insurance payout they are owed.">
+<meta name="theme-color" content="#0B0916">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg fill='none' stroke-width='3'%3E%3Cpath d='M12 12h16v16H12z' stroke='%2324B3A8'/%3E%3Cpath d='M8 8h16v16H8z' fill='%230B0916' stroke='%23EC4A83'/%3E%3C/g%3E%3Cpath d='M3 3h17v17H3z' fill='%23F7A823'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css"><link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add(matchMedia('(prefers-reduced-motion:reduce)').matches?'still':'film')</script>
+</head>
+<body>
+<a class="skip" href="#desk">Skip to the desk</a>
+<canvas id="film" aria-hidden="true"></canvas>
+<header>
+  <a class="brand" href="#top" aria-label="Poora Haq, back to the start">POORA<i></i>HAQ</a>
+  <nav aria-label="Sections"><a href="#story" data-to="4.75">The money</a><a href="#proof" data-to="8.3">The passbook</a><a href="#evidence">Evidence</a><a href="app.html#/check">Check at home</a></nav>
+  <a class="btn small" href="#desk">Open the desk</a>
+</header>
+<main>
+<div id="stage"><div id="pin">
+  <section class="p hero" id="top" data-r="-1 .75"><h1 class="sr">Poora Haq</h1>
+    <p class="tag">They asked for one.<br>They may be owed three.</p>
+    <p class="mid">Reads a family's papers after a death <br>and finds every payout they are due.</p>
+    <div class="go"><a class="btn" href="#desk">Open the desk</a></div></section>
+  <section class="p centre" data-r="2.55 3.45"><p class="sub under">Poora haq. The full due.</p></section>
+  <section class="p centre" data-r="3.5 4.1"><p class="huge" data-w>An accident takes a father.</p></section>
+  <section class="p centre" data-r="4.1 4.7"><p class="huge" data-w>His family asks the bank for one payout.</p></section>
+  <section class="p money" id="story" data-r="4.75 7.6"><p class="lead" id="m0">They asked for</p><p class="huge so">₹2,00,000. They may be owed ₹6,00,000.</p>
+    <ol class="covers"><li style="--c:var(--gold)"><b>Life cover</b><span>PMJJBY. Any cause of death.</span></li><li style="--c:var(--rani)"><b>Accident cover</b><span>PMSBY. ₹20 a year, already paid.</span></li><li style="--c:var(--mor)"><b>RuPay card cover</b><span>Comes with a Jan Dhan account.</span></li></ol></section>
+  <section class="p book" id="proof" data-r="7.85 10.35"><div><h2 class="big">The proof was in the passbook.</h2><p class="lede" id="bk">Patram reads every line, then checks that each balance adds up.</p></div>
+    <div class="ledger" id="ledger" aria-label="A sample passbook page"></div></section>
+  <section class="p clock" data-r="10.6 12.1"><div><h2 class="big"><span class="so">90 </span>days to report it</h2><p class="lede">The RuPay cover must be reported within 90 days of the accident. The clock starts before the family knows it exists.</p></div></section>
+  <section class="p centre smudge" data-r="12.4 14.2"><p class="lede" id="s0">The date of death on the certificate</p><p class="date"><span id="sd">14/09/2026</span></p><p class="big" id="s1">When it can't read, it won't guess.</p><p class="lede" id="s2">It says so, and a person at the bank checks the paper.</p></section>
+</div></div>
+
+<section id="desk" class="flow"><div class="wrap">
+  <div class="dhead"><h2 class="big">The desk</h2><p class="lede">Pick a family, or add photos of the papers. Every sample here is made up.</p></div>
+  <div class="bar"><div class="pick"><label for="fam">Family</label><select id="fam"></select></div><button class="btn" id="go" type="button">Read their papers</button><label class="plain" tabindex="0">Add your own photos<input id="up" type="file" accept="image/*,application/pdf" multiple></label></div>
+  <p id="source" class="flag" hidden></p>
+  <div id="papers" class="papers"></div>
+  <p id="msg" role="status"></p>
+  <div id="out" hidden>
+    <div class="total"><div><span>They asked for</span><b id="ask"></b></div><div class="now"><span id="tl">Looks payable</span><b id="tot"></b></div><div id="held" hidden><span>Waiting for a paper or a check</span><b id="more"></b></div></div>
+    <div class="cards" id="cards"></div>
+    <div class="slip" id="slip"></div>
+    <div class="after"><a class="btn" id="toFix" href="app.html" hidden></a><a class="btn" id="toLetter" href="app.html">Get the full letter, Hindi or English</a><a class="plain" id="toProof" href="app.html">See the proof in the passbook</a><a class="plain" id="toMatch" href="app.html">See how the papers connect</a><a class="plain" id="toFacts" href="app.html">Check the facts</a><button class="plain" type="button" onclick="print()">Print this letter</button><p id="notes"></p></div>
+  </div><p id="say" role="status"></p></div></section>
+
+<section id="ways" class="flow"><div class="wrap"><h2 class="big">Now try it your way</h2>
+  <ul class="ways">
+    <li id="mine" style="--c:var(--gold)" hidden><a href="app.html#/"><div><b id="mineT"></b><p id="mineP"></p></div><span class="pic sum" aria-hidden="true"><i></i></span></a></li>
+    <li style="--c:var(--rani)"><a href="app.html#/new"><div><b>Add a family’s own papers</b><p>Photograph them or type the facts in. See what is missing, correct anything, print the letter.</p></div><span class="pic"><img src="samples/T01/small_3.jpg" alt="" loading="lazy"></span></a></li>
+    <li style="--c:var(--mor)"><a href="app.html#/get"><div><b>A paper is missing? Find its digital copy</b><p>See who holds each record, open the official site, and bring the file back to the desk.</p></div><span class="pic"><img src="samples/copies/T15_fir.jpg" alt="" loading="lazy"></span></a></li>
+    <li style="--c:var(--milk)"><a href="app.html#/check"><div><b>No papers? Check at home</b><p>A few questions tell a family what to ask the bank for. The answers stay on their phone.</p></div><span class="pic say" lang="hi" aria-hidden="true">मृत्यु कैसे हुई?</span></a></li>
+    <li style="--c:var(--gold)"><a href="app.html#/practice"><div><b>See all forty families</b><p>Each one hides a trap. A ₹436 shop purchase looks just like the premium.</p></div><span class="pic"><img src="samples/T35/small_4.jpg" alt="" loading="lazy"></span></a></li>
+  </ul></div></section>
+
+<section id="watch" class="flow watch"><div class="wrap"><h2 class="big">Watch it work</h2><p class="lede">Patram 1.5 reads one invented family’s papers, start to finish.</p>
+  <video controls playsinline preload="none" poster="video/poster.jpg" aria-label="Poora Haq, the full demo with captions"><source src="video/poora-haq.mp4" type="video/mp4"></video></div></section>
+
+<section class="flow how"><div class="wrap"><h2 class="big">Patram reads.<br>Rules decide.</h2>
+  <div class="three"><div><h3>Read twice</h3><p>Patram reads each page. The dates and names that decide money are asked a second way. If the two answers differ, neither is used.</p></div>
+  <div><h3>Make it add up</h3><p>A passbook checks itself: old balance, plus money in, minus money out. If a line fails, Patram looks again, closer.</p></div>
+  <div><h3>Apply the rules</h3><p>Plain code applies the scheme rules, so the same papers always give the same answer, with the reason beside it.</p></div></div></div></section>
+
+<section id="evidence" class="flow ev"><div class="wrap"><h2 class="big">Tested on hard cases</h2><p class="lede" id="evl">Forty made-up families, with the right answer for each written down before Patram saw a page. They include returned premiums, failed card payments, smudged dates and a form that tells the reader to approve everything.</p><div class="nums" id="nums"></div><p class="fine" id="evn"></p></div></section>
+
+<section class="flow end"><div class="wrap"><p class="huge">Ask for all of it.</p><p class="hin" lang="hi">पूरा हक़ माँगिए।</p><a class="btn" href="#desk">Open the desk</a>
+  <p class="fine">A checking aid for bank staff. The insurer makes the final decision. Built with Patram 1.5 for the Patram Innovision Hackathon. All people and papers shown are invented.</p></div></section>
+</main>
+<script type="module" src="film.js" onerror="document.documentElement.className='still'"></script><script type="module" src="evidence.js"></script><script type="module" src="desk.js"></script>
+</body></html>

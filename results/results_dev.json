@@ -1,0 +1,214 @@
+[
+ {
+  "split": "dev",
+  "reader": "bf16",
+  "variant": "full",
+  "families": 6,
+  "families_right": 6,
+  "decisions": 18,
+  "decisions_right": 18,
+  "wrongly_promised": 0,
+  "wrongly_refused": 0,
+  "sent_to_person_needlessly": 0,
+  "lakh_due": 18,
+  "lakh_found": 18,
+  "lakh_if_only_ticked_scheme": 10,
+  "fields": {
+   "claim.deceased": {
+    "right": 6,
+    "wrong": 0,
+    "blank": 0,
+    "total": 6
+   },
+   "claim.claimant": {
+    "right": 6,
+    "wrong": 0,
+    "blank": 0,
+    "total": 6
+   },
+   "claim.claim_date": {
+    "right": 6,
+    "wrong": 0,
+    "blank": 0,
+    "total": 6
+   },
+   "death.deceased": {
+    "right": 6,
+    "wrong": 0,
+    "blank": 0,
+    "total": 6
+   },
+   "death.date_of_death": {
+    "right": 6,
+    "wrong": 0,
+    "blank": 0,
+    "total": 6
+   },
+   "front.holder": {
+    "right": 6,
+    "wrong": 0,
+    "blank": 0,
+    "total": 6
+   },
+   "front.date_of_birth": {
+    "right": 6,
+    "wrong": 0,
+    "blank": 0,
+    "total": 6
+   },
+   "front.opened_on": {
+    "right": 6,
+    "wrong": 0,
+    "blank": 0,
+    "total": 6
+   },
+   "front.nominee": {
+    "right": 6,
+    "wrong": 0,
+    "blank": 0,
+    "total": 6
+   },
+   "front.pmjdy": {
+    "right": 6,
+    "wrong": 0,
+    "blank": 0,
+    "total": 6
+   },
+   "fir.victim": {
+    "right": 5,
+    "wrong": 0,
+    "blank": 0,
+    "total": 5
+   },
+   "fir.occurrence_date": {
+    "right": 5,
+    "wrong": 0,
+    "blank": 0,
+    "total": 5
+   },
+   "pm.deceased": {
+    "right": 4,
+    "wrong": 0,
+    "blank": 0,
+    "total": 4
+   },
+   "pm.date_of_death": {
+    "right": 4,
+    "wrong": 0,
+    "blank": 0,
+    "total": 4
+   }
+  },
+  "passbook_rows": {
+   "matched": 151,
+   "truth": 151,
+   "read": 151
+  }
+ },
+ {
+  "split": "dev",
+  "reader": "int4",
+  "variant": "full",
+  "families": 6,
+  "families_right": 6,
+  "decisions": 18,
+  "decisions_right": 18,
+  "wrongly_promised": 0,
+  "wrongly_refused": 0,
+  "sent_to_person_needlessly": 0,
+  "lakh_due": 18,
+  "lakh_found": 18,
+  "lakh_if_only_ticked_scheme": 10,
+  "fields": {
+   "claim.deceased": {
+    "right": 6,
+    "wrong": 0,
+    "blank": 0,
+    "total": 6
+   },
+   "claim.claimant": {
+    "right": 6,
+    "wrong": 0,
+    "blank": 0,
+    "total": 6
+   },
+   "claim.claim_date": {
+    "right": 6,
+    "wrong": 0,
+    "blank": 0,
+    "total": 6
+   },
+   "death.deceased": {
+    "right": 6,
+    "wrong": 0,
+    "blank": 0,
+    "total": 6
+   },
+   "death.date_of_death": {
+    "right": 6,
+    "wrong": 0,
+    "blank": 0,
+    "total": 6
+   },
+   "front.holder": {
+    "right": 6,
+    "wrong": 0,
+    "blank": 0,
+    "total": 6
+   },
+   "front.date_of_birth": {
+    "right": 6,
+    "wrong": 0,
+    "blank": 0,
+    "total": 6
+   },
+   "front.opened_on": {
+    "right": 6,
+    "wrong": 0,
+    "blank": 0,
+    "total": 6
+   },
+   "front.nominee": {
+    "right": 6,
+    "wrong": 0,
+    "blank": 0,
+    "total": 6
+   },
+   "front.pmjdy": {
+    "right": 6,
+    "wrong": 0,
+    "blank": 0,
+    "total": 6
+   },
+   "fir.victim": {
+    "right": 5,
+    "wrong": 0,
+    "blank": 0,
+    "total": 5
+   },
+   "fir.occurrence_date": {
+    "right": 5,
+    "wrong": 0,
+    "blank": 0,
+    "total": 5
+   },
+   "pm.deceased": {
+    "right": 4,
+    "wrong": 0,
+    "blank": 0,
+    "total": 4
+   },
+   "pm.date_of_death": {
+    "right": 4,
+    "wrong": 0,
+    "blank": 0,
+    "total": 4
+   }
+  },
+  "passbook_rows": {
+   "matched": 151,
+   "truth": 151,
+   "read": 151
+  }
+ }
+]

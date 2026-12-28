@@ -1,0 +1,1 @@
+{"prompt": "What kind of document is this page? Reply with exactly one of these and nothing else:\ninsurance claim form\ndeath certificate\npassbook first page with account details\nlist of bank transactions\npolice report (FIR)\npost-mortem report\nhospital death summary\nsomething else", "answer": "list of bank transactions", "seconds": 0.888, "tokens": 5}

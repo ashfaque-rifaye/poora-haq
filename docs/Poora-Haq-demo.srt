@@ -1,0 +1,79 @@
+1
+00:00:00,300 --> 00:00:07,456
+When someone with a basic bank account dies in India, their family may be owed three separate insurance covers.
+
+2
+00:00:08,066 --> 00:00:13,754
+An accident takes a father. His family asks the bank for one payout.
+
+3
+00:00:14,366 --> 00:00:18,996
+Two lakh rupees. But behind it, there may be six.
+
+4
+00:00:20,366 --> 00:00:25,243
+The proof was in the passbook: two small premiums, and one card payment.
+
+5
+00:00:26,366 --> 00:00:34,636
+Poora Haq looks for the full due. Patram reads the papers. Plain rules, not the model, decide.
+
+6
+00:00:35,233 --> 00:00:42,168
+Now the real thing. Five papers of an invented family, with one left out on purpose.
+
+7
+00:00:42,766 --> 00:00:52,410
+Patram names each page, copies out the facts, and reads the passbook line by line. The app checks that every balance adds up.
+
+8
+00:00:53,000 --> 00:00:59,757
+Two lakh looks payable. Four lakh more is waiting for the missing paper: the police report.
+
+9
+00:01:00,366 --> 00:01:04,917
+Match shows how the papers connect, and exactly where the gap is.
+
+10
+00:01:05,533 --> 00:01:12,460
+The app names the official site to open, and what to have ready. The clerk brings the file back.
+
+11
+00:01:13,066 --> 00:01:20,454
+Patram reads only the new page, in four seconds. Now, every paper holds together.
+
+12
+00:01:21,066 --> 00:01:24,330
+Six lakh rupees. Not two.
+
+13
+00:01:24,933 --> 00:01:29,118
+And the family leaves with a letter in Hindi, in plain words.
+
+14
+00:01:29,799 --> 00:01:35,509
+In practice mode you can also ask for a digital copy, but only if the family agrees.
+
+15
+00:01:36,399 --> 00:01:42,253
+No papers at all? A few questions tell a family what to ask the bank for.
+
+16
+00:01:42,866 --> 00:01:52,774
+We tested 40 invented families, with the right answers written first. Patram with our rules got all 120 decisions right.
+
+17
+00:01:52,924 --> 00:01:58,874
+Patram deciding alone got 66, and wrongly promised money 51 times.
+
+18
+00:01:59,466 --> 00:02:08,817
+But these papers are clean and invented. A perfect score means our test is too easy. Real papers come next.
+
+19
+00:02:09,433 --> 00:02:16,097
+Reading 1,000 pages cost about $4. The 4-bit version needs half the memory.
+
+20
+00:02:16,700 --> 00:02:23,045
+A family's full claim should not depend on knowing what to ask for. Ask for all of it.

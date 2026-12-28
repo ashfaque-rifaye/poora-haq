@@ -1,0 +1,4 @@
+// Fills in the evidence numbers. They appear only after Patram has read the test set; until then the page shows the size of the test.
+const res = await fetch('data/results.json').then(r => r.ok ? r.json() : null).catch(() => null), fact = (n, l) => `<div><b>${n}</b><span>${l}</span></div>`;
+document.getElementById('nums').innerHTML = res ? fact(`${res.decisions_right}/${res.decisions}`, 'decisions right') + fact(res.wrongly_promised, 'wrong promises') + fact(`₹${res.lakh_found}L`, `found, of ₹${res.lakh_due} lakh due`) : fact(40, 'families') + fact(225, 'pages') + fact(120, 'decisions to get right');
+document.getElementById('evn').textContent = res ? 'Papers are synthetic. The full method, misses included, is in the write-up.' : 'Accuracy figures will appear here once Patram has read the full set.';

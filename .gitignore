@@ -1,0 +1,14 @@
+.env
+*.key
+*.pub
+__pycache__/
+.vercel/
+node_modules/
+logs/
+# working notes, kept on this computer
+STATUS.md
+YOUR-STEPS.md
+SUBMISSION.md
+IDEAS.md
+REQUIREMENTS.md
+docs/footage/

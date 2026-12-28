@@ -1,0 +1,2 @@
+bf16 shards=6 seconds=1320
+bf16 shards=6 seconds=29

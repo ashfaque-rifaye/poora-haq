@@ -1,0 +1,14 @@
+{
+ "quant": "int4",
+ "gpu": "AMD Instinct MI300X VF",
+ "families": 6,
+ "pages": 33,
+ "model_calls": 99,
+ "pages_per_minute": 10.28,
+ "seconds_per_family_median": 32.5,
+ "seconds_per_family_max": 34.0,
+ "seconds_per_call_median": 0.35,
+ "tokens_per_second": 49.1,
+ "peak_memory_gb": 8.4,
+ "usd_per_1000_pages_at_2_59_an_hour": 4.2
+}
