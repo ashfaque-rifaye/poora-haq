@@ -1,4 +1,4 @@
-# Poora Haq (पूरा हक़): the full claim, not just the one the family asked for
+# Poora Haq (पूरा हक़): finds the insurance covers a family can claim after a death
 
 When someone with a basic bank account dies in India, their family may be owed up to three insurance covers. Each has its own form, papers and dates. Poora Haq lets a bank clerk photograph the family's papers. **Patram 1.5 reads them. Plain code, not a model, decides** which covers look payable, what is missing, and what a person must check.
 
@@ -10,7 +10,7 @@ When someone with a basic bank account dies in India, their family may be owed u
 
 Four answers are possible: **PAY** (looks payable), **NO**, **PAPER** (bring this paper) and **PERSON** (a person must check). The insurer always makes the final decision.
 
-**Live app:** https://poora-haq.vercel.app  |  **Video:** [docs/Poora-Haq-demo.mp4](docs/Poora-Haq-demo.mp4)  |  **Write-up:** [docs/Poora-Haq-writeup.pdf](docs/Poora-Haq-writeup.pdf)
+**Live app:** https://poora-haq.vercel.app  |  **Video:** [docs/Poora-Haq-demo.mp4](docs/Poora-Haq-demo.mp4)  |  **Pitch deck:** [docs/Poora-Haq-pitch-deck.pdf](docs/Poora-Haq-pitch-deck.pdf)  |  **Write-up:** [docs/Poora-Haq-writeup.pdf](docs/Poora-Haq-writeup.pdf)
 
 ![The answer screen, read live by Patram 1.5](docs/shots/answer.jpg)
 

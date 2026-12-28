@@ -24,11 +24,11 @@
  "failures": [
   "<b>Patram should not decide.</b> Given all pages and the rules in one prompt, it promised money wrongly 51 times in 120. It said yes to a blurred passbook, another person's death certificate and a missing police report. It never refused wrongly, because it nearly always said yes.",
   "<b>It drops a letter in PMJJBY.</b> 13 passbook lines in the test set came back as “PMJBY”. We found this on a practice family and made the code accept both before scoring the test set. Without that fix the score is 116 of 120, with four families wrongly refused life cover.",
-  "<b>Our extra checks did not help on this set.</b> Without them the score is also 120 of 120, and they blanked one correct name. We keep them for poor photos, but have not proved they earn their cost.",
+  "<b>Our extra checks did not help on this set.</b> Without them the score is also 120 of 120, and they blanked one correct name. We keep them for poor photos, but have not shown they are worth the extra time.",
   "<b>Receipts are harder.</b> On CORD, 5 of 94 totals were wrong and 27 of the 260 prices read did not match."
  ],
  "limits": [
-  "<b>A perfect score here means the set is too easy, not that the app is finished.</b> The papers are synthetic, printed by our own code with mild tilt and shading. We have not tested real papers, handwriting or regional-language forms, and no clerk or family has used it yet.",
+  "<b>A perfect score means our test set is too easy.</b> The papers are synthetic, printed by our own code with mild tilt and shading. We have not tested real papers, handwriting or regional-language forms, and no clerk or family has used it yet.",
   "We made dim, tilted, grainy copies of 12 families, but the rented GPU hour ended before those results were saved, so we report none.",
   "There is no live link to DigiLocker or police sites: the app points to the official page and takes the file back. It does not verify signatures or QR codes. A native reader has not checked the Hindi."
  ],

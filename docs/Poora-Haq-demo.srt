@@ -1,79 +1,87 @@
 1
-00:00:00,300 --> 00:00:07,456
-When someone with a basic bank account dies in India, their family may be owed three separate insurance covers.
+00:00:01,350 --> 00:00:02,800
+This is Poora Haq.
 
 2
-00:00:08,066 --> 00:00:13,754
-An accident takes a father. His family asks the bank for one payout.
+00:00:03,649 --> 00:00:11,696
+Hi, I'm Asha. I work at a bank. Radha's husband died in a road accident, and she wants to claim his life cover.
 
 3
-00:00:14,366 --> 00:00:18,996
-Two lakh rupees. But behind it, there may be six.
+00:00:12,349 --> 00:00:18,174
+I also have to check for two more covers she may not know about. The answer is somewhere in these papers.
 
 4
-00:00:20,366 --> 00:00:25,243
-The proof was in the passbook: two small premiums, and one card payment.
+00:00:18,816 --> 00:00:26,629
+This is our homepage. It walks through a case like Radha's. The family asks for one payout, two lakh rupees.
 
 5
-00:00:26,366 --> 00:00:34,636
-Poora Haq looks for the full due. Patram reads the papers. Plain rules, not the model, decide.
+00:00:27,183 --> 00:00:34,561
+The account had three covers: life, accident, and the RuPay card. Together, that is six lakh.
 
 6
-00:00:35,233 --> 00:00:42,168
-Now the real thing. Five papers of an invented family, with one left out on purpose.
+00:00:35,116 --> 00:00:43,447
+The passbook shows it. A premium of ₹436, a premium of ₹20, and one card withdrawal.
 
 7
-00:00:42,766 --> 00:00:52,410
-Patram names each page, copies out the facts, and reads the passbook line by line. The app checks that every balance adds up.
+00:00:44,016 --> 00:00:50,575
+The card cover has a 90-day limit. And if a date is smudged, the app asks me to check the paper.
 
 8
-00:00:53,000 --> 00:00:59,757
-Two lakh looks payable. Four lakh more is waiting for the missing paper: the police report.
+00:00:51,149 --> 00:00:57,381
+Further down there is a desk to try, links into the app, this video, how it works, and our test results.
 
 9
-00:01:00,366 --> 00:01:04,917
-Match shows how the papers connect, and exactly where the gap is.
+00:01:01,716 --> 00:01:06,252
+Now let's help Radha. I open the practice families, and pick hers.
 
 10
-00:01:05,533 --> 00:01:12,460
-The app names the official site to open, and what to have ready. The clerk brings the file back.
+00:01:08,949 --> 00:01:12,204
+These are the papers she brought. I press read.
 
 11
-00:01:13,066 --> 00:01:20,454
-Patram reads only the new page, in four seconds. Now, every paper holds together.
+00:01:12,649 --> 00:01:20,748
+Patram 1.5 reads each page: the claim form, the death certificate, the passbook, and the post-mortem report.
 
 12
-00:01:21,066 --> 00:01:24,330
-Six lakh rupees. Not two.
+00:01:21,316 --> 00:01:26,921
+Two lakh is payable now. Four lakh more is waiting, because the police report is missing.
 
 13
-00:01:24,933 --> 00:01:29,118
-And the family leaves with a letter in Hindi, in plain words.
+00:01:29,116 --> 00:01:34,064
+I can compare what Patram read with the photo, and correct it if something is wrong.
 
 14
-00:01:29,799 --> 00:01:35,509
-In practice mode you can also ask for a digital copy, but only if the family agrees.
+00:01:36,149 --> 00:01:42,573
+Match puts the papers side by side: same person, same dates. And here is the gap.
 
 15
-00:01:36,399 --> 00:01:42,253
-No papers at all? A few questions tell a family what to ask the bank for.
+00:01:44,483 --> 00:01:49,301
+So I ask Radha if I may request the police report. She says yes.
 
 16
-00:01:42,866 --> 00:01:52,774
-We tested 40 invented families, with the right answers written first. Patram with our rules got all 120 decisions right.
+00:01:50,349 --> 00:01:56,592
+The app shows the official police site. This is a practice case, so I ask for an invented copy instead.
 
 17
-00:01:52,924 --> 00:01:58,874
-Patram deciding alone got 66, and wrongly promised money 51 times.
+00:01:59,949 --> 00:02:05,541
+Patram reads the new page, and now all three covers are payable. Six lakh.
 
 18
-00:01:59,466 --> 00:02:08,817
-But these papers are clean and invented. A perfect score means our test is too easy. Real papers come next.
+00:02:07,549 --> 00:02:11,676
+Radha takes home a letter in Hindi. I can switch it to English too.
 
 19
-00:02:09,433 --> 00:02:16,097
-Reading 1,000 pages cost about $4. The 4-bit version needs half the memory.
+00:02:13,516 --> 00:02:20,505
+This is the same app with Patram running live on a rented GPU. Five pages took 45 seconds.
 
 20
-00:02:16,700 --> 00:02:23,045
-A family's full claim should not depend on knowing what to ask for. Ask for all of it.
+00:02:21,249 --> 00:02:31,282
+We tested 40 invented families. With our rules, all 120 decisions were right. When Patram decided alone, 66 were right.
+
+21
+00:02:31,849 --> 00:02:40,164
+We made these papers ourselves and they are clean, so real papers are the next step. Reading 1,000 pages costs about $4.
+
+22
+00:02:40,716 --> 00:02:44,628
+The app and the code are both online. Thank you for watching.

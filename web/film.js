@@ -116,7 +116,7 @@ async function start() {
       const first = a < 0, f = first ? 1 - seg(y, b - .55, b - .2) : seg(y, a, a + .16) * (1 - seg(y, b - .16, b)); const on = f > .001; if (e._on !== on) { e._on = on; e.classList.toggle('on', on); } if (!on) continue; e.style.opacity = f;
       const ws = e._w ||= [...e.querySelectorAll('.w')]; ws.forEach((w, i) => w.classList.toggle('in', y > a + .06 + i / ws.length * (b - a) * .42));
     }
-    $$('.covers li').forEach((l, i) => l.classList.toggle('in', y > [4.95, 5.75, 6.5][i])); $('#m0').textContent = y > 6.45 ? 'They may be owed' : y > 5.55 ? 'But look behind it' : 'They asked for'; $('.money').classList.toggle('flip', y > 6.95);
+    $$('.covers li').forEach((l, i) => l.classList.toggle('in', y > [4.95, 5.75, 6.5][i])); $('#m0').textContent = y > 6.45 ? 'They may be owed' : y > 5.55 ? 'The account had more covers' : 'They asked for'; $('.money').classList.toggle('flip', y > 6.95);
     const q = seg(y, 8.1, 9.95), led = $('#ledger'), rows = led._r ||= [...led.querySelectorAll('.r')], h = led.clientHeight, at = q * h; $('.scan').style.transform = `translateY(${at}px)`; $('.scan').style.opacity = q > 0 && q < 1 ? 1 : 0; let hits = 0; rows.forEach(r => { if ('hit' in r.dataset) { const on = at > r.offsetTop + r.offsetHeight * .7; r.classList.toggle('hit', on); hits += on; } }); if ($('#bk')._h !== hits) { $('#bk')._h = hits; $('#bk').textContent = SAY[hits]; }
     const m = seg(y, 12.65, 13.15), lost = m > .97; $('#sd').textContent = lost ? '?' : '14/09/2026'; $('#sd').style.opacity = lost ? 0 : 1; $('#sd').style.filter = lost ? '' : `blur(${(m * .16).toFixed(3)}em)`; for (const [id, k] of [['#s0', 1 - seg(y, 13, 13.2)], ['#s1', seg(y, 13.15, 13.35)], ['#s2', seg(y, 13.35, 13.55)]]) $(id).style.opacity = k;
   }
